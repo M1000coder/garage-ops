@@ -1,0 +1,186 @@
+[
+ {
+  "name": "Bay utilisation",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Booked bay hours",
+    "default": 132.0
+   },
+   {
+    "label": "Available bay hours",
+    "default": 160.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Labour recovery",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Billed hours",
+    "default": 118.0
+   },
+   {
+    "label": "Clocked hours",
+    "default": 136.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Average invoice",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Revenue (\u20ac)",
+    "default": 21400.0
+   },
+   {
+    "label": "Jobs",
+    "default": 96.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Parts margin",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Parts revenue (\u20ac)",
+    "default": 9200.0
+   },
+   {
+    "label": "Parts cost (\u20ac)",
+    "default": 5980.0
+   }
+  ],
+  "expr": "(a-b)/a*100"
+ },
+ {
+  "name": "Labour rate needed",
+  "unit": "\u20ac/hour",
+  "fields": [
+   {
+    "label": "Monthly costs (\u20ac)",
+    "default": 28600.0
+   },
+   {
+    "label": "Billed hours month",
+    "default": 472.0
+   },
+   {
+    "label": "Margin target (%)",
+    "default": 20.0
+   }
+  ],
+  "expr": "a/b*(1+c/100)"
+ },
+ {
+  "name": "Comeback rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Comebacks",
+    "default": 3.0
+   },
+   {
+    "label": "Jobs",
+    "default": 96.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Tyre storage revenue",
+  "unit": "\u20ac/season",
+  "fields": [
+   {
+    "label": "Sets stored",
+    "default": 140.0
+   },
+   {
+    "label": "Fee per set (\u20ac)",
+    "default": 45.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Courtesy car cost",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Cars",
+    "default": 3.0
+   },
+   {
+    "label": "Cost per car (\u20ac)",
+    "default": 420.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "MOT pass first time",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Passed first",
+    "default": 71.0
+   },
+   {
+    "label": "Tests",
+    "default": 88.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Parts stock turns",
+  "unit": "turns/year",
+  "fields": [
+   {
+    "label": "Parts cost year (\u20ac)",
+    "default": 71800.0
+   },
+   {
+    "label": "Average stock (\u20ac)",
+    "default": 16400.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Waiting jobs value",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Jobs waiting",
+    "default": 12.0
+   },
+   {
+    "label": "Average invoice (\u20ac)",
+    "default": 223.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Break-even jobs",
+  "unit": "jobs/week",
+  "fields": [
+   {
+    "label": "Fixed costs week (\u20ac)",
+    "default": 7150.0
+   },
+   {
+    "label": "Margin per job (\u20ac)",
+    "default": 118.0
+   }
+  ],
+  "expr": "a/b"
+ }
+]
